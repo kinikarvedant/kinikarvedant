@@ -2,7 +2,7 @@
 
 Master of Data Science student at RMIT in Melbourne. I build machine learning and software on messy, real data: city sensor feeds, traffic simulations and factory images. Two software internships taught me React, Node.js and REST APIs.
 
-**Open to data, ML and software internships** in Melbourne.
+**Open to data, ML and software internships and part-time work** in Melbourne.
 
 ### Projects
 
